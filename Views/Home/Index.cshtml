@@ -1,0 +1,55 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="hero-section d-flex align-items-center">
+    <div class="container text-center text-white">
+
+        <h1 class="display-3 fw-bold mb-3">
+            MotoMall
+        </h1>
+
+        <p class="lead mb-4">
+            Premium motorcycle parts, gear, and accessories — all in one place.
+        </p>
+
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a href="/Product" class="btn btn-lg btn-warning px-4">
+                Browse Products
+            </a>
+            <a href="/Home/About" class="btn btn-lg btn-outline-light px-4">
+                About Us
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<style>
+    .hero-section {
+        min-height: 80vh;
+        background: url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+        position: relative;
+    }
+
+        .hero-section::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.6);
+        }
+
+        .hero-section .container {
+            position: relative;
+            z-index: 2;
+        }
+
+    .btn-warning {
+        background-color: #ff6a00;
+        border: none;
+    }
+
+        .btn-warning:hover {
+            background-color: #e85f00;
+        }
+</style>
